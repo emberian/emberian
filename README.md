@@ -10,8 +10,6 @@ https://github.com/emberian/dregg and https://github.com/emberian/minidregg and 
 these coins fund my work:
 - dregg (supporting the Dragon's Egg verified hypermedia ecosystem, autonomous agentic development, and machine autarky) https://pump.fun/coin/XkeTXo1125vz5H9svJpGiw4JvLbN8VmMu9cmMvspump
 
-my personal mina address is EKF5Uk95ng6vVHTPCq6bg5f1hjAehJDTAbFYhEHfXg5edXTjGozD
-
 my personal eth address is 0x46d42e1C97299dafC44B857976713dAB464CFF19
 
 my personal sol address is FL8qBdxTMVReqNcU6Qq5ueXeteqPQwKPBqNzMrorJtad
